@@ -2,6 +2,9 @@
 
 一款功能强大的 ComfyUI 自定义节点插件，集成了 **APIMart、RunningHub、Grsai** 三大平台的 AI 图像生成能力，支持 20+ 模型、多图参考绑定、人脸模糊、LLM 对话、分镜拆分等多种功能。
 
+> **推荐搭配使用：[ComfyUI-Image-Choose](https://github.com/kungful/comfyui-image_choose)**
+> 本插件 `workflows/` 目录下的工作流大多依赖 Image-Choose 来实现图片预览选择、批次路由和循环迭代控制。两者搭配使用才能发挥完整工作流的最佳效果，建议一并安装。
+
 ## 功能特性
 
 ### 核心节点
@@ -157,15 +160,4 @@ Pillow
 torch
 numpy
 opencv-python
-```
-
-## 许可证
-
-MIT License
-
-## 致谢
-
-- [APIMart](https://apimart.ai) - AI 图像生成 API 平台
-- [RunningHub](https://www.runninghub.cn) - 企业级 AI 图像生成平台
-- [GrsAI](https://grsai.ai) - AI 图像生成服务
-- [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - 强大的 AI 图像工作流引擎
+`
